@@ -279,3 +279,10 @@ section[id] { scroll-margin-top: 5.5rem; }
   html { scroll-behavior: auto; }
   .btn, .project, .card { transition: none; }
 }
+
+@media (max-width: 740px) {
+  .hero__inner, .areas, .process, .case { grid-template-columns: minmax(0, 1fr); }
+  .hero__title { font-size: clamp(2.25rem, 9.8vw, 3.25rem); }
+  .hero__text, .hero__visual { min-width: 0; }
+  .badge { right: 0; }
+}
