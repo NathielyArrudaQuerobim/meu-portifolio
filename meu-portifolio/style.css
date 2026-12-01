@@ -214,3 +214,68 @@ svg { stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round
   .dash__stats small { font-size: 8px; }
   .contact__box { padding: 2.4rem 1.6rem; }
 }
+
+
+/* Retrato e identidade visual do portfólio */
+.hero {
+  background: radial-gradient(ellipse at 83% 88%, #eee0ff 0, transparent 42%), #fdfafd;
+}
+.hero__inner { min-height: 0; gap: clamp(1rem, 3vw, 3rem); }
+.hero__visual {
+  isolation: isolate;
+  width: min(100%, 29rem);
+  height: auto;
+  aspect-ratio: 1.05;
+  justify-self: center;
+  margin-top: 3rem;
+}
+.hero__circle {
+  inset: auto auto 0 50%;
+  width: 88%; height: auto; aspect-ratio: 1;
+  background: radial-gradient(circle at 32% 26%, #f1dfff, #d9b9f4 64%, #bf92e5);
+}
+.hero__circle::before {
+  content: ''; position: absolute; inset: -3% 4% 2% -4%;
+  border: 1px solid #a76ac480; border-radius: 50%;
+}
+.hero__photo {
+  width: min(81%, 22rem); height: auto; max-width: 100%;
+  filter: drop-shadow(0 6px 9px #36154525);
+}
+.badge {
+  right: 0; bottom: 6%; padding: .75rem 1rem; gap: .65rem;
+  border-radius: 1rem; box-shadow: 0 9px 28px #34103f20;
+}
+.badge svg { width: 1.45rem; height: 1.45rem; }
+.badge strong { font-size: .92rem; }
+.hero__title { text-wrap: balance; }
+.hero__title span { color: #7418ad; }
+.btn--primary { background: linear-gradient(105deg, #8120bd, #4d116e); }
+.project__img--dark {
+  background: radial-gradient(ellipse at 74% 16%, #9550b8, transparent 51%), linear-gradient(140deg, #422653, #24132e 82%);
+}
+.project__img--light { background: linear-gradient(145deg, #f8f2ff 10%, #d8bdeb 75%, #c1a7d6); }
+.project--side:last-child .project__img { background: linear-gradient(135deg, #f5eef7, #c6afce); }
+.browser { transform: rotate(-5deg); }
+.browser__books span { box-shadow: inset 3px 0 0 #ffffff45, 1px 2px 3px #25133433; }
+section[id] { scroll-margin-top: 5.5rem; }
+@media (min-width: 741px) and (max-width: 1000px) {
+  .hero__inner { grid-template-columns: 1.05fr 1fr; }
+  .hero__title { font-size: clamp(3rem, 5.6vw, 4rem); }
+  .hero__text { padding-block: 2rem; }
+}
+@media (max-width: 740px) {
+  .hero__inner { gap: .5rem; }
+  .hero__text { padding: 2rem 0 .5rem; }
+  .hero__visual { width: min(92%, 23rem); margin-top: 0; }
+  .hero__actions { gap: 1rem; margin-top: 1.4rem; }
+  .badge { right: -2%; bottom: 5%; }
+  .project__img--dark { min-height: 245px; }
+  .dash__main { min-width: 0; }
+  .dash__stats div { padding-inline: .3rem; }
+  .case__visual { min-width: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn, .project, .card { transition: none; }
+}
