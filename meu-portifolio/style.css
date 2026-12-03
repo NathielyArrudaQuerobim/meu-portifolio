@@ -361,3 +361,17 @@ section[id] { scroll-margin-top: 5.5rem; }
 @media (max-width: 640px) {
   .brand__logo { height: 42px; }
 }
+
+/* ================= BLOCO DE CONTATO (aviãozinho + frase) ================= */
+.contact__box { grid-template-columns: auto 1fr auto; justify-content: stretch; gap: 2.4rem; padding: 2.6rem 3.4rem; }
+.contact__plane { width: 140px; height: auto; color: var(--roxo); stroke-width: 2.2; }
+.contact__trail { stroke-dasharray: 4 5; stroke-width: 1.8; }
+.contact__text { padding-left: 2.4rem; border-left: 1px solid #cbb9db; }
+.contact__box .contact__text .serif-title { font-style: italic; font-weight: 500; font-size: clamp(1.9rem, 3.2vw, 2.7rem); padding: 0; border: 0; }
+.contact__text .serif-title em { color: var(--roxo); font-weight: 700; }
+.contact__text p { margin-top: .5rem; color: var(--texto); }
+@media (max-width: 1000px) {
+  .contact__box { grid-template-columns: 1fr; justify-items: start; gap: 1.4rem; padding: 2.4rem 1.8rem; }
+  .contact__plane { width: 110px; }
+  .contact__text { padding-left: 0; border-left: 0; }
+}
