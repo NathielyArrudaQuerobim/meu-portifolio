@@ -286,3 +286,12 @@ section[id] { scroll-margin-top: 5.5rem; }
   .hero__text, .hero__visual { min-width: 0; }
   .badge { right: 0; }
 }
+
+
+/* Título principal com a fonte Poppins */
+.hero__title {
+  font-family: "Poppins", var(--sans);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -.035em;
+}
