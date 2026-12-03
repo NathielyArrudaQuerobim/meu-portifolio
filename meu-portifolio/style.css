@@ -391,3 +391,6 @@ section[id] { scroll-margin-top: 5.5rem; }
   .footer__inner { flex-direction: column; text-align: center; gap: 1rem; white-space: normal; }
   .footer__inner > * + * { padding-left: 0; border-left: 0; }
 }
+
+/* ================= ABERTURA: SÓ O "N", MAIOR ================= */
+.intro__mark { font-size: clamp(6.5rem, 18vw, 11rem); padding-right: 0; border-right: 0; }
