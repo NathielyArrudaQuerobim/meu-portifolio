@@ -354,3 +354,10 @@ section[id] { scroll-margin-top: 5.5rem; }
   .intro { display: none; }
   .hero__text > *, .hero__visual { animation: none; }
 }
+
+/* ================= LOGO "N" DO CABEÇALHO ================= */
+.brand__logo { display: block; height: 52px; width: auto; transition: transform .25s; }
+.brand:hover .brand__logo { transform: translateY(-2px); }
+@media (max-width: 640px) {
+  .brand__logo { height: 42px; }
+}
