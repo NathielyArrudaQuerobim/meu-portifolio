@@ -740,3 +740,14 @@ section[id] { scroll-margin-top: 5.5rem; }
   .hero__visual { width: min(100%, 34rem); }
   .hero .hero__photo { width: min(94%, 30rem); }
 }
+
+/* ================= CARDS FLUTUANTES FORA DA FOTO ================= */
+.dev-badge--code { top: 6%; left: 6%; }
+.dev-window { left: -12%; top: 34%; }
+.dev-badge--laptop { left: -6%; right: auto; bottom: 10%; }
+.badge--status { top: 4%; right: -8%; bottom: auto; }
+@media (max-width: 640px) {
+  .dev-badge--code { top: 2%; left: 0; }
+  .dev-window, .dev-badge--laptop { display: none; }
+  .badge--status { top: -3%; right: 0; }
+}
