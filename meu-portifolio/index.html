@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,800&family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=10">
+  <link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 
@@ -77,7 +77,7 @@
           </div>
         </div>
 
-        <img src="assets/img/99d947ef-d9ea-41f8-8c87-16175b6412a4.png" alt="Foto de Nathiely Querobim Arruda" class="hero__photo">
+        <img src="assets/img/nathiely-hero.png" alt="Foto de Nathiely Querobim Arruda sorrindo" width="953" height="1029" class="hero__photo">
 
         <div class="dev-badge dev-badge--laptop" aria-hidden="true">
           <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
@@ -91,30 +91,112 @@
     </div>
   </section>
 
-  <!-- ================= ÁREAS DE INTERESSE ================= -->
-  <section class="section section--tint" id="sobre">
-    <div class="container areas">
-      <div class="areas__head">
-        <p class="eyebrow">Áreas de interesse</p>
-        <h2 class="title">Tecnologia com foco em soluções.</h2>
+  <!-- ================= SOBRE MIM ================= -->
+  <section class="about" id="sobre" aria-labelledby="sobre-titulo">
+    <div class="container about__inner">
+
+      <div class="about__intro">
+        <p class="eyebrow">Sobre mim</p>
+        <h2 class="title" id="sobre-titulo">Prazer, eu sou a <span>Nathiely.</span></h2>
+        <p class="about__text">Sou Técnica em Desenvolvimento de Sistemas, de Limeira (SP). Gosto de criar soluções que resolvem problemas de forma prática, funcional e intuitiva, da interface ao banco de dados.</p>
+        <!-- EXEMPLO: texto provisório, a Nathiely escreve o dela -->
+        <p class="about__text"><span class="ex">[Conte em 1 ou 2 frases como você chegou à tecnologia e o que mais gosta de fazer. Ex.: o projeto de que mais se orgulha.]</span></p>
+        <p class="about__text">Estou aberta a oportunidades de estágio, projetos e novas experiências na área de tecnologia.</p>
+        <ul class="chips" aria-label="O que eu busco">
+          <li class="chip">Estágio</li>
+          <li class="chip">Projetos</li>
+          <!-- EXEMPLO: modalidade de trabalho -->
+          <li class="chip ex">[Presencial · Híbrido · Remoto]</li>
+        </ul>
       </div>
-      <div class="areas__cards">
-        <article class="card">
-          <svg class="icon" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg>
-          <h3>Interfaces web</h3>
-          <p>Construção de interfaces responsivas e acessíveis.</p>
+
+      <aside class="cracha" aria-label="Cartão de perfil de Nathiely">
+        <div class="cracha__top">
+          <div class="cracha__avatar">
+            <img src="assets/img/nathiely-hero.png" alt="Retrato de Nathiely Querobim Arruda" width="953" height="1029" loading="lazy">
+          </div>
+          <div class="cracha__id">
+            <h3>Nathiely Querobim Arruda</h3>
+            <p>Técnica em Desenvolvimento de Sistemas</p>
+          </div>
+        </div>
+        <div class="cracha__meta">
+          <span class="status"><span class="status-dot" aria-hidden="true"></span>Aberta a oportunidades</span>
+          <span class="cracha__meta-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            Limeira, SP
+          </span>
+        </div>
+        <p class="cracha__sign">“Transformando ideias em soluções.”</p>
+        <div class="cracha__actions">
+          <!-- TODO: PDF do currículo -->
+          <a href="#" class="btn btn--primary">
+            <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg>
+            Baixar currículo
+          </a>
+          <a href="#contato" class="btn btn--outline">Entrar em contato</a>
+        </div>
+      </aside>
+
+      <div class="about__grid">
+        <article class="about-card" aria-labelledby="formacao-titulo">
+          <div class="about-card__head">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9.5 12 4.5l10 5-10 5Z"/><path d="M6 11.5v5c0 1.4 2.7 3 6 3s6-1.6 6-3v-5"/><path d="M22 9.5v6"/></svg>
+            <h3 id="formacao-titulo">Formação</h3>
+          </div>
+          <ul class="timeline">
+            <li>
+              <strong>Técnica em Desenvolvimento de Sistemas</strong>
+              <!-- EXEMPLO: instituição e período -->
+              <small><span class="ex">[Instituição]</span> · <span class="ex">[2023 – 2025]</span></small>
+            </li>
+            <!-- EXEMPLO: 2º item opcional, remover se não houver -->
+            <li class="is-opcional">
+              <strong><span class="ex">[Curso, graduação ou certificação]</span></strong>
+              <small><span class="ex">[Instituição]</span> · <span class="ex">[ano ou “em andamento”]</span></small>
+            </li>
+          </ul>
         </article>
-        <article class="card">
-          <svg class="icon" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
-          <h3>Aplicações</h3>
-          <p>Desenvolvimento de aplicações funcionais.</p>
-        </article>
-        <article class="card">
-          <svg class="icon" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
-          <h3>Banco de dados</h3>
-          <p>Modelagem, consultas e organização de dados.</p>
+
+        <article class="about-card about-card--tools" aria-labelledby="ferramentas-titulo">
+          <div class="about-card__head">
+            <h3 id="ferramentas-titulo">Áreas e ferramentas</h3>
+          </div>
+          <div class="areas-mini">
+            <div class="area">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg>
+              <h4>Interfaces web</h4>
+              <p>Construção de interfaces responsivas e acessíveis.</p>
+              <!-- EXEMPLO: tecnologias e projeto -->
+              <ul class="chips" aria-label="Ferramentas de interfaces web">
+                <li class="chip ex">[HTML]</li><li class="chip ex">[CSS]</li><li class="chip ex">[JavaScript]</li>
+              </ul>
+              <span class="area__uso">Usado em: <a href="#projetos"><span class="ex">[Nome do projeto]</span></a></span>
+            </div>
+            <div class="area">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+              <h4>Aplicações</h4>
+              <p>Desenvolvimento de aplicações funcionais.</p>
+              <!-- EXEMPLO: tecnologias e projeto -->
+              <ul class="chips" aria-label="Ferramentas de aplicações">
+                <li class="chip ex">[Linguagem]</li><li class="chip ex">[Framework]</li><li class="chip ex">[Git]</li>
+              </ul>
+              <span class="area__uso">Usado em: <a href="#projetos"><span class="ex">[Nome do projeto]</span></a></span>
+            </div>
+            <div class="area">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+              <h4>Banco de dados</h4>
+              <p>Modelagem, consultas e organização de dados.</p>
+              <!-- EXEMPLO: tecnologias e projeto -->
+              <ul class="chips" aria-label="Ferramentas de banco de dados">
+                <li class="chip ex">[SQL]</li><li class="chip ex">[Banco usado]</li>
+              </ul>
+              <span class="area__uso">Usado em: <a href="#projetos"><span class="ex">[Nome do projeto]</span></a></span>
+            </div>
+          </div>
         </article>
       </div>
+
     </div>
   </section>
 
