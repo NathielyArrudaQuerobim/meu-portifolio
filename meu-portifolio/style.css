@@ -1251,8 +1251,8 @@ a:focus-visible { outline: 3px solid #a855f7; outline-offset: 3px; }
 .cracha::before { content: ""; display: block; width: 46px; height: 5px; margin: 0 auto 1.4rem; border-radius: 999px; background: rgba(233, 213, 255, .28); }
 .cracha__top { display: flex; align-items: center; gap: 1.1rem; }
 .cracha__avatar { position: relative; flex-shrink: 0; width: 88px; height: 88px; border-radius: 50%; overflow: hidden; border: 2px solid #c084fc; background: radial-gradient(circle at 50% 30%, #7e22ce, #2a0f4d); }
-/* Recorte no rosto: a foto é larga e o avatar é pequeno */
-.cracha__avatar img { position: absolute; left: -152%; top: -14%; width: 300%; max-width: none; height: auto; }
+/* Recorte: rosto inteiro com cabelo e ombros; a foto é larga e o avatar é pequeno */
+.cracha__avatar img { position: absolute; left: -66%; top: 7%; width: 180%; max-width: none; height: auto; }
 .cracha__id h3 { font-size: 1.2rem; font-weight: 700; line-height: 1.25; color: #fff; }
 .cracha__id p { margin-top: .25rem; color: #d8c7ee; font-size: .9rem; line-height: 1.35; }
 .cracha__meta { display: grid; gap: .65rem; margin-top: 1.3rem; padding-top: 1.2rem; border-top: 1px solid rgba(192, 132, 252, .2); font-size: .9rem; color: #e6d8f8; }
