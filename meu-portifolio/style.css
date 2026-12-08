@@ -1214,16 +1214,23 @@ a:focus-visible { outline: 3px solid #a855f7; outline-offset: 3px; }
 /* A área transparente à esquerda da foto abriga os cards flutuantes */
 .hero .hero__photo { width: min(100%, 34rem); height: auto; }
 .dev-badge--code { top: 6%; left: 3%; }
-.badge--status { top: 6%; left: 15%; right: auto; }
+.badge--status { top: 6%; left: calc(3% + 70px); right: auto; }
 .dev-window { left: -6%; top: 28%; }
 .dev-badge--laptop { left: 2%; bottom: 28%; }
+/* Cards empilhados à esquerda com distância fixa; a janela some para não encostar nos outros nem no cabelo */
 @media (max-width: 1000px) {
   .hero .hero__photo { width: min(100%, 28rem); }
+  .dev-badge--code { top: .75rem; left: 0; width: 46px; height: 46px; }
+  .badge--status { top: 4.35rem; left: 0; right: auto; padding: .55rem .8rem; font-size: .78rem; }
+  .badge--status strong { font-size: .82rem; }
+  .dev-window { display: none; }
+}
+/* Duas colunas apertadas: foto à direita abre espaço para o selo sem tocar o cabelo */
+@media (min-width: 741px) and (max-width: 1000px) {
+  .hero .hero__photo { width: min(88%, 28rem); margin-left: auto; }
 }
 @media (max-width: 640px) {
   .hero .hero__photo { width: 100%; }
-  .dev-badge--code { top: 4%; left: 0; }
-  .badge--status { top: 20%; left: 0; }
 }
 
 /* ================= SOBRE MIM ================= */
@@ -1252,7 +1259,7 @@ a:focus-visible { outline: 3px solid #a855f7; outline-offset: 3px; }
 .cracha__meta-item { display: flex; align-items: center; gap: .6rem; }
 .cracha__meta-item svg { flex-shrink: 0; width: 18px; height: 18px; color: #c084fc; }
 .status { display: inline-flex; align-items: center; gap: .6rem; width: fit-content; padding: .38rem .8rem; border: 1px solid rgba(192, 132, 252, .34); border-radius: 999px; background: rgba(255, 255, 255, .06); font-size: .85rem; font-weight: 600; color: #f3e8ff; }
-.cracha__sign { margin-top: 1.25rem; padding: .85rem 1rem; border-left: 3px solid #a855f7; border-radius: 0 10px 10px 0; background: rgba(255, 255, 255, .04); font-family: var(--serif); font-style: italic; font-size: 1.1rem; line-height: 1.4; color: #f3e8ff; }
+.cracha__sign { margin-top: 1.25rem; padding: .85rem 1rem; border-left: 3px solid #a855f7; border-radius: 0 10px 10px 0; background: rgba(255, 255, 255, .04); font-family: var(--serif); font-style: italic; font-size: 1.1rem; line-height: 1.4; font-weight: 500; color: #f3e8ff; }
 .cracha__actions { display: grid; gap: .7rem; margin-top: 1.4rem; }
 .cracha__actions .btn { justify-content: center; padding: .85rem 1.2rem; font-size: .96rem; }
 
@@ -1282,7 +1289,7 @@ a:focus-visible { outline: 3px solid #a855f7; outline-offset: 3px; }
 .area p { color: var(--muted); font-size: .92rem; line-height: 1.45; }
 .chips { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .9rem; }
 .chip { display: inline-flex; align-items: center; padding: .3rem .7rem; border: 1px solid var(--linha); border-radius: 999px; background: var(--lilas-claro); color: var(--roxo-btn); font-size: .8rem; font-weight: 600; }
-.chip.ex { border-color: #a35bd6; }
+.chip.ex { border-style: dashed; border-color: #a35bd6; }
 .area__uso { display: block; margin-top: .85rem; color: var(--muted); font-size: .85rem; }
 .area__uso a { color: var(--roxo); font-weight: 600; border-bottom: 1px solid currentColor; transition: color .2s; }
 .area__uso a:hover { color: var(--roxo-btn); border-bottom-width: 2px; }
