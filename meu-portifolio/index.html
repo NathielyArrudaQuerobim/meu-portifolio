@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; base-uri 'none'; form-action 'none'">
   <title>Nathiely Querobim Arruda | Desenvolvimento de Sistemas</title>
   <meta name="description" content="Portfólio de Nathiely Querobim Arruda, Técnica em Desenvolvimento de Sistemas em Limeira, SP.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -249,7 +251,7 @@
         </a>
 
         <!-- Projeto 2 -->
-        <a href="#" class="project project--side">
+        <div class="project project--side">
           <div class="project__img project__img--light">
             <div class="phone" aria-hidden="true">
               <div class="phone__notch"></div>
@@ -271,10 +273,10 @@
             </div>
             <span class="arrow">↗</span>
           </div>
-        </a>
+        </div>
 
         <!-- Projeto 3 -->
-        <a href="#" class="project project--side">
+        <div class="project project--side">
           <div class="project__img project__img--light">
             <div class="lib-device" aria-hidden="true">
               <div class="lib-device__bar"><i></i><i></i><i></i></div>
@@ -323,7 +325,7 @@
             </div>
             <span class="arrow">↗</span>
           </div>
-        </a>
+        </div>
       </div>
     </div>
   </section>
@@ -335,7 +337,6 @@
         <p class="eyebrow">Estudo de caso</p>
         <h2 class="serif-title">Do rascunho<br>à interface.</h2>
         <p class="case__lead">Acompanhe o processo de desenvolvimento do Painel de solicitações, da ideia ao protótipo.</p>
-        <a href="#" class="link">Explorar estudo de caso <span>↗</span></a>
       </div>
       <div class="case__visual">
         <div class="laptop laptop--case" aria-hidden="true">
