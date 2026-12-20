@@ -598,16 +598,26 @@ medirCabecalho();
 new ResizeObserver(medirCabecalho).observe(header);
 
 // O scroll suave do site levaria segundos para atravessar os 380vh da seção: saltos que passam por ela são instantâneos.
+// A navegação nativa (histórico, foco) faz o salto; só desligamos o scroll suave até o próximo quadro.
+// o navegador aplica o salto da âncora depois do layout do quadro seguinte: um rAF só devolveria o scroll suave cedo demais
+const doisQuadros = fn => requestAnimationFrame(() => requestAnimationFrame(fn));
+const saltoInstantaneo = () => {
+  document.documentElement.style.scrollBehavior = 'auto';
+  doisQuadros(() => { document.documentElement.style.scrollBehavior = ''; });
+};
+// o clique numa âncora também dispara popstate; só o Voltar/Avançar (sem clique) entra por ali
+let porClique = false;
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href^="#"]');
   const alvo = a && a.hash.length > 1 && document.getElementById(decodeURIComponent(a.hash.slice(1)));
   if (!alvo || alvo === secao || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  porClique = true;
+  doisQuadros(() => { porClique = false; });
   const s = secao.getBoundingClientRect(), y = alvo.getBoundingClientRect().top;
   if (s.bottom <= Math.min(0, y) || s.top >= Math.max(0, y)) return;
-  e.preventDefault();
-  alvo.scrollIntoView({ behavior: 'instant' });
-  history.pushState(null, '', a.hash);
+  saltoInstantaneo();
 });
+addEventListener('popstate', () => { if (!porClique) saltoInstantaneo(); });
 
 // Sem WebGL2 fica a imagem. Com ele, a classe de rolagem entra já (o navegador restaura a rolagem de um reload
 // com a seção na altura final) e a three.js só é baixada quando a seção chega perto da tela.

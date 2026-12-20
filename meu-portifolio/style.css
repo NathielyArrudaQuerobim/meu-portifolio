@@ -195,7 +195,7 @@ svg { stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round
   .processo--rolagem { height: auto; }
   .processo--rolagem .processo__palco { position: static; height: auto; padding-top: 0; }
   .processo--rolagem .processo__cena { position: sticky; top: var(--processo-h); z-index: 2; height: 52vh; height: 52svh; max-width: none; background: var(--lilas-claro); }
-  .processo--rolagem .processo__cena::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 56px; pointer-events: none; background: linear-gradient(transparent, #f5edfa); }
+  .processo--rolagem .processo__cena::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 57px; pointer-events: none; background: linear-gradient(transparent, #f5edfa); }
   .processo--rolagem .processo__texto { padding-top: 24px; }
   .processo--rolagem .processo__passos { gap: 0; margin-top: 0; }
   .processo--rolagem .processo__item { min-height: 48vh; min-height: 48svh; display: flex; flex-direction: column; justify-content: center; }
